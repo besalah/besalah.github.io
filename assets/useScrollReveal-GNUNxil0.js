@@ -1,0 +1,1 @@
+import{c as e}from"./jsx-runtime-Bzurii0-.js";import{t}from"./scrollReveal-DWWrFZWR.js";var n=e();function r(e){let r=(0,n.useRef)(null);return(0,n.useEffect)(()=>{let n=r.current;if(n)return t(n,e)},[e?.threshold,e?.staggerDelay]),r}export{r as t};
