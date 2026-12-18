@@ -1,0 +1,30 @@
+{
+  "name": "شركة دروب الشرق للسفر والسياحة",
+  "short_name": "دروب الشرق",
+  "lang": "ar",
+  "dir": "rtl",
+  "description": "تأشيرات الصين ومعرض كانتون وحجوزات الطيران والفنادق من طرابلس.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#161a1e",
+  "theme_color": "#b5121a",
+  "icons": [
+    {
+      "src": "/brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/brand/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
